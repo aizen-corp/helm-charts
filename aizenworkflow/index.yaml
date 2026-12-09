@@ -3,7 +3,7 @@ entries:
   workflow:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:48.170350972-08:00"
+    created: "2026-12-09T12:42:34.471665148-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -20,7 +20,24 @@ entries:
     version: 1.0.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:48.019062888-08:00"
+    created: "2026-12-09T12:42:34.326271589-08:00"
+    dependencies:
+    - condition: infra.enabled
+      name: infra
+      repository: ""
+    - condition: core.enabled
+      name: core
+      repository: ""
+    description: Helm chart for Aizen workflow deployment
+    digest: b65644e9b73649a1efa4220fd9ca95da92f341b1fa3ab5c5d34e628228259e2d
+    name: workflow
+    type: application
+    urls:
+    - workflow-1.0.0-2026-12-09.tgz
+    version: 1.0.0-2026-12-09
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-09T12:42:34.186265289-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -37,7 +54,7 @@ entries:
     version: 1.0.0-2026-11-25
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:47.866522175-08:00"
+    created: "2026-12-09T12:42:34.034794703-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -54,7 +71,7 @@ entries:
     version: 1.0.0-2026-11-19
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:47.723040909-08:00"
+    created: "2026-12-09T12:42:33.881450508-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -71,7 +88,7 @@ entries:
     version: 1.0.0-2026-11-05
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:47.568288926-08:00"
+    created: "2026-12-09T12:42:33.726703574-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -88,7 +105,7 @@ entries:
     version: 1.0.0-2026-11-02
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:47.405548265-08:00"
+    created: "2026-12-09T12:42:33.583426874-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -105,7 +122,7 @@ entries:
     version: 1.0.0-2026-10-29
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:47.251996262-08:00"
+    created: "2026-12-09T12:42:33.441013494-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -122,7 +139,7 @@ entries:
     version: 1.0.0-2026-10-26
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:47.100656898-08:00"
+    created: "2026-12-09T12:42:33.304147502-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -139,7 +156,7 @@ entries:
     version: 1.0.0-2026-10-22
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:46.943620696-08:00"
+    created: "2026-12-09T12:42:33.155362394-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -156,7 +173,7 @@ entries:
     version: 1.0.0-2026-10-08
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:46.795664681-08:00"
+    created: "2026-12-09T12:42:33.009553346-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -173,7 +190,7 @@ entries:
     version: 1.0.0-2026-09-24
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:46.649093397-08:00"
+    created: "2026-12-09T12:42:32.865657207-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -190,7 +207,7 @@ entries:
     version: 1.0.0-2026-09-14
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:46.491781214-08:00"
+    created: "2026-12-09T12:42:32.724553436-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -207,7 +224,7 @@ entries:
     version: 1.0.0-2026-08-17
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:46.330945503-08:00"
+    created: "2026-12-09T12:42:32.566030414-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -224,7 +241,7 @@ entries:
     version: 1.0.0-2026-07-30
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:46.17237767-08:00"
+    created: "2026-12-09T12:42:32.425803133-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -241,7 +258,7 @@ entries:
     version: 1.0.0-2026-07-27
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:46.018610008-08:00"
+    created: "2026-12-09T12:42:32.284483542-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -256,4 +273,4 @@ entries:
     urls:
     - workflow-1.0.0-2026-07-16.tgz
     version: 1.0.0-2026-07-16
-generated: "2026-11-25T14:43:45.856238966-08:00"
+generated: "2026-12-09T12:42:32.123207181-08:00"

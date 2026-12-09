@@ -3,7 +3,7 @@ entries:
   aizen:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:35.099405665-08:00"
+    created: "2026-12-09T12:39:42.351002342-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -20,7 +20,24 @@ entries:
     version: 1.0.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:34.916106399-08:00"
+    created: "2026-12-09T12:39:42.168250012-08:00"
+    dependencies:
+    - condition: infra.enabled
+      name: infra
+      repository: ""
+    - condition: core.enabled
+      name: core
+      repository: ""
+    description: Helm chart for Aizen deployment
+    digest: 0696e4edefb99b563150274902b87a55792fee3bb1dd727313262a82088c5180
+    name: aizen
+    type: application
+    urls:
+    - aizen-1.0.0-2026-12-09.tgz
+    version: 1.0.0-2026-12-09
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-09T12:39:41.998632166-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -37,7 +54,7 @@ entries:
     version: 1.0.0-2026-11-25
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:34.752848079-08:00"
+    created: "2026-12-09T12:39:41.823045551-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -54,7 +71,7 @@ entries:
     version: 1.0.0-2026-11-19
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:34.576047281-08:00"
+    created: "2026-12-09T12:39:41.64411193-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -71,7 +88,7 @@ entries:
     version: 1.0.0-2026-11-05
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:34.401713253-08:00"
+    created: "2026-12-09T12:39:41.45966333-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -88,7 +105,7 @@ entries:
     version: 1.0.0-2026-11-02
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:34.221065096-08:00"
+    created: "2026-12-09T12:39:41.299546699-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -105,7 +122,7 @@ entries:
     version: 1.0.0-2026-10-29
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:34.047190078-08:00"
+    created: "2026-12-09T12:39:41.095450279-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -122,7 +139,7 @@ entries:
     version: 1.0.0-2026-10-26
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:33.861455152-08:00"
+    created: "2026-12-09T12:39:40.917296097-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -139,7 +156,7 @@ entries:
     version: 1.0.0-2026-10-22
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:33.681545195-08:00"
+    created: "2026-12-09T12:39:40.731050358-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -156,7 +173,7 @@ entries:
     version: 1.0.0-2026-10-08
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:33.520127734-08:00"
+    created: "2026-12-09T12:39:40.534173034-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -173,7 +190,7 @@ entries:
     version: 1.0.0-2026-09-24
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:33.362633552-08:00"
+    created: "2026-12-09T12:39:40.35934267-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -190,7 +207,7 @@ entries:
     version: 1.0.0-2026-09-14
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:33.184131455-08:00"
+    created: "2026-12-09T12:39:40.180022598-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -207,7 +224,7 @@ entries:
     version: 1.0.0-2026-08-17
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:32.99902145-08:00"
+    created: "2026-12-09T12:39:39.994926329-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -224,7 +241,7 @@ entries:
     version: 1.0.0-2026-07-30
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:32.817678434-08:00"
+    created: "2026-12-09T12:39:39.806963501-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -241,7 +258,7 @@ entries:
     version: 1.0.0-2026-07-27
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-25T14:43:32.638421037-08:00"
+    created: "2026-12-09T12:39:39.609619338-08:00"
     dependencies:
     - condition: infra.enabled
       name: infra
@@ -256,4 +273,4 @@ entries:
     urls:
     - aizen-1.0.0-2026-07-16.tgz
     version: 1.0.0-2026-07-16
-generated: "2026-11-25T14:43:32.45494213-08:00"
+generated: "2026-12-09T12:39:39.417174573-08:00"
