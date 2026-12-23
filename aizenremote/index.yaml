@@ -3,7 +3,7 @@ entries:
   aizenremote:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.965503115-08:00"
+    created: "2026-12-22T13:40:48.501368183-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -23,7 +23,27 @@ entries:
     version: 1.0.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.952869417-08:00"
+    created: "2026-12-22T13:40:48.487134818-08:00"
+    dependencies:
+    - condition: metastorage.enabled
+      name: metastorage
+      repository: ""
+    - condition: mcad-controller.enabled
+      name: mcad-controller
+      repository: ""
+    - condition: jobcontroller.enabled
+      name: jobcontroller
+      repository: ""
+    description: Helm chart for Aizen remote deployment
+    digest: a487e7984dd7d8beae9cae73338ca52f640fe13296f2b700b9468d0a6541078c
+    name: aizenremote
+    type: application
+    urls:
+    - aizenremote-1.0.0-2026-12-22.tgz
+    version: 1.0.0-2026-12-22
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-22T13:40:48.473401183-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -43,7 +63,7 @@ entries:
     version: 1.0.0-2026-12-10
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.94000376-08:00"
+    created: "2026-12-22T13:40:48.459535157-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -63,7 +83,7 @@ entries:
     version: 1.0.0-2026-12-09
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.923010755-08:00"
+    created: "2026-12-22T13:40:48.444054433-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -83,7 +103,7 @@ entries:
     version: 1.0.0-2026-11-25
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.908964058-08:00"
+    created: "2026-12-22T13:40:48.430865567-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -103,7 +123,7 @@ entries:
     version: 1.0.0-2026-11-19
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.8952613-08:00"
+    created: "2026-12-22T13:40:48.418341561-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -123,7 +143,7 @@ entries:
     version: 1.0.0-2026-11-05
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.882000383-08:00"
+    created: "2026-12-22T13:40:48.405636546-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -143,7 +163,7 @@ entries:
     version: 1.0.0-2026-11-02
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.866999047-08:00"
+    created: "2026-12-22T13:40:48.392529411-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -163,7 +183,7 @@ entries:
     version: 1.0.0-2026-10-29
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.854965159-08:00"
+    created: "2026-12-22T13:40:48.377260146-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -183,7 +203,7 @@ entries:
     version: 1.0.0-2026-10-26
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.843519322-08:00"
+    created: "2026-12-22T13:40:48.363135312-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -203,7 +223,7 @@ entries:
     version: 1.0.0-2026-10-22
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.831509794-08:00"
+    created: "2026-12-22T13:40:48.349611846-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -223,7 +243,7 @@ entries:
     version: 1.0.0-2026-10-08
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.819124277-08:00"
+    created: "2026-12-22T13:40:48.333665522-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -243,7 +263,7 @@ entries:
     version: 1.0.0-2026-09-24
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.806623889-08:00"
+    created: "2026-12-22T13:40:48.324494864-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -263,7 +283,7 @@ entries:
     version: 1.0.0-2026-09-14
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.792564472-08:00"
+    created: "2026-12-22T13:40:48.310717829-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -283,7 +303,7 @@ entries:
     version: 1.0.0-2026-08-17
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.777459436-08:00"
+    created: "2026-12-22T13:40:48.298634003-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -303,7 +323,7 @@ entries:
     version: 1.0.0-2026-07-30
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-10T12:24:06.760440369-08:00"
+    created: "2026-12-22T13:40:48.285750798-08:00"
     dependencies:
     - condition: metastorage.enabled
       name: metastorage
@@ -321,4 +341,4 @@ entries:
     urls:
     - aizenremote-1.0.0-2026-07-16.tgz
     version: 1.0.0-2026-07-16
-generated: "2026-12-10T12:24:06.738079554-08:00"
+generated: "2026-12-22T13:40:48.263690766-08:00"
